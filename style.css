@@ -1,0 +1,70 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+background-color: rgb(255, 255, 251);
+background-image:url(imagem/agiota.jpg);
+background-size: 400px 1000px;
+}
+
+/* topo / cabeça */
+header {
+    padding: 250px;
+    margin: 0;
+    text-align: center;
+    background-color: rgba(164, 229, 238, 0.699);
+    margin-top: 10px;
+}
+ /* menu */
+ nav {
+    margin: 50px;
+ }
+ nav a {
+text-decoration: none;
+margin: 100px;
+ }
+
+ nav a:hover {
+    text-decoration: underline;
+    color: chartreuse;
+ }
+
+ /* sessoes */
+ section {
+    background-color: rgba(0, 139, 139, 0.692);
+    border-radius: 10px;
+    margin-bottom: 50px;
+    border: 50px solid brown
+ }
+ /* textos */
+ h1 {
+    color: blueviolet;
+    text-align: end;
+ } 
+ h2 {
+    color: yellow;
+    position: relative;
+    left: 27%;
+ }
+ h3 {
+    color: midnightblue;
+    position: relative;
+    left: 33%;
+ }
+ p {
+    color: chocolate;
+    position: relative;
+    left: 64%;
+ }
+
+ /* tabela */
+table {
+    width: 67%;
+    border-collapse: separate;
+}
+th,td {
+    color: rgba(128, 255, 0, 0.075);
+}
+img {
+    position: relative;
+    left: 45%;
+}
+/* final*/
